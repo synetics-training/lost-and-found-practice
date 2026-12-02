@@ -1,0 +1,5 @@
+[flake8]
+# 실습 1은 PEP 8 기본 줄 길이(79자)로 검사함 - 슬라이드의 위반 28건 기준
+# 팀 저장소의 .flake8은 max-line-length = 100
+max-complexity = 10
+extend-exclude = .venv
